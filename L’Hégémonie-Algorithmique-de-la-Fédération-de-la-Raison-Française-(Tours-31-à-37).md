@@ -1,4 +1,4 @@
-# Pax Historia — Simulation 3
+# Pax Historia
 Pax Historia
 
 
